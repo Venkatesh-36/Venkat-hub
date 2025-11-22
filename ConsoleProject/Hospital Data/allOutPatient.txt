@@ -1,0 +1,10 @@
+OP101,ArunKumar,28,9876543210,12/4 Meenakshi Street Madurai,M,A+,high fever,Vikram,Consultation
+OP102,LakshmiPriya,35,9865123478,22/7 Race Course Road Coimbatore,F,B+,Thyroid,Meena,Checkup
+OP103,RaviShankar,42,9840012345,45 Anna Nagar Chennai,M,O+,Diabetes,Menaka,Routine Visit
+OP104,MeenaRani,30,9876001122,5/11 North Car Street Tirunelveli,F,AB+,Migraine,Priya,Consultation
+OP105,SureshBabu,50,9887766554,9/22 Cherry Road Salem,M,B-,Arthritis,Vikram,Follow-up
+OP106,KavithaRaj,27,9123456780,3/8 Rock Fort Street Trichy,F,A-,Allergy,Suresh,Testing
+OP107,MohanDas,38,9001122334,18/5 Gandhi Nagar Vellore,M,O-,Back Pain,Meena,Consultation
+OP108,PriyaDharshini,24,9812345678,6/9 Mettur Road Erode,F,A+,Cold and Cough,Menaka,Treatment
+Op109,GaneshKumar,45,9887766123,2/14 Ekambaranathar Street Kanchipuram,M,AB-,Hypertension,Priya,Medication Review
+OP110,DeepaLakshmi,33,9556677889,10/16 Big Temple Road Thanjavur,F,O+,High fever,Vikram,Checkup

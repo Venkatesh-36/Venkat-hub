@@ -1,0 +1,5 @@
+D101,Vikram,40,9876543210,1/2 South Street Madurai,M,A+,85000.0,Cardiology,7
+D102,Priya,35,9865123478,12/7 Race Course Road Coimbatore,F,B+,78000.0,Neurology,4
+D103,Meena,38,9876001122,14/9 North Car Street Tirunelveli,F,AB+,82000.0,Gynecology,3
+D104,Suresh,50,9887766554,6/3 Cherry Road Salem,M,B-,100000.0,Endocrinology,2
+D105,Menaka,17,1234567890,1/2 south street surandai,F,o-,100000.0,fever special,4

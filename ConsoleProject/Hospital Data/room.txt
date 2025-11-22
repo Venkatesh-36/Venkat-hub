@@ -1,0 +1,11 @@
+General,101,true
+Semi-Private,102,true
+Private,103,true
+Private,104,true
+General,105,true
+General,106,true
+Deluxe,107,true
+Deluxe,108,true
+general,109,true
+general,110,true
+private,111,false
